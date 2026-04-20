@@ -1,0 +1,27 @@
+# Core
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+pydantic==2.7.1
+pydantic-settings==2.2.1
+
+# Database
+sqlalchemy==2.0.30
+aiosqlite==0.20.0         # SQLite async driver (dev)
+asyncpg==0.29.0           # PostgreSQL async driver (prod)
+alembic==1.13.1           # Migrations
+
+# Auth
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# HTTP client (WhatsApp API calls)
+httpx==0.27.0
+
+# Stripe
+stripe==9.9.0
+
+# Email notifications
+aiosmtplib==3.0.1
+
+# Env
+python-dotenv==1.0.1
